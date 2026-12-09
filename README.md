@@ -1,8 +1,12 @@
-# Predict Future Sales
+# Predict Future Sales (Kaggle)
 
-Forecasting next-month sales for every shop–product pair at 1C Company, a large Russian software firm,
-using 2.9 million daily transactions. Built for the Kaggle competition
-[Predict Future Sales](https://www.kaggle.com/competitions/competitive-data-science-predict-future-sales).
+[![Kaggle](https://img.shields.io/badge/Kaggle-Predict%20Future%20Sales-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/competitive-data-science-predict-future-sales)
+
+My solution to the Kaggle competition
+[**Predict Future Sales**](https://www.kaggle.com/competitions/competitive-data-science-predict-future-sales)
+(the final project of the *How to Win a Data Science Competition* course).
+The goal is to forecast next-month sales for every shop–product pair at 1C Company, a large Russian
+software firm, using 2.9 million daily transactions provided by Kaggle.
 
 **Stack:** Python · pandas · NumPy · TensorFlow/Keras (LSTM) · XGBoost · scikit-learn · Jupyter / Google Colab
 
