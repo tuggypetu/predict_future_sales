@@ -1,0 +1,14 @@
+# Kaggle data and generated artifacts (see data/DATA_DESCRIPTION.md)
+data/*
+!data/DATA_DESCRIPTION.md
+*.npy
+*.h5
+*.csv
+*.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
